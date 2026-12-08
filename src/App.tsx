@@ -9,6 +9,7 @@ import { PinLockScreen } from './components/common/PinLockScreen';
 import { CommandPalette } from './components/common/CommandPalette';
 import { FloatingPomodoroPill } from './features/pomodoro/FloatingPomodoroPill';
 import { KeyboardShortcutsModal } from './components/common/KeyboardShortcutsModal';
+import { InstallPromptModal } from './components/common/InstallPromptModal';
 
 import { HomeView } from './features/home/HomeView';
 import { TaskView } from './features/tasks/TaskView';
@@ -124,6 +125,9 @@ export const App: React.FC = () => {
 
       {/* Keyboard Shortcuts (?) & Accent Theme Modal */}
       <KeyboardShortcutsModal />
+
+      {/* Mobile / PWA Install App Popup */}
+      <InstallPromptModal />
     </div>
   );
 };
