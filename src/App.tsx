@@ -6,11 +6,18 @@ import { QuickAddModal } from './components/layout/QuickAddModal';
 import { EditTaskModal } from './components/layout/EditTaskModal';
 import { SettingsModal } from './components/common/SettingsModal';
 import { PinLockScreen } from './components/common/PinLockScreen';
+import { CommandPalette } from './components/common/CommandPalette';
+import { FloatingPomodoroPill } from './features/pomodoro/FloatingPomodoroPill';
+import { KeyboardShortcutsModal } from './components/common/KeyboardShortcutsModal';
 
 import { HomeView } from './features/home/HomeView';
 import { TaskView } from './features/tasks/TaskView';
 import { RoutineView } from './features/routines/RoutineView';
 import { PomodoroView } from './features/pomodoro/PomodoroView';
+import { AnalyticsView } from './features/analytics/AnalyticsView';
+import { NotesView } from './features/notes/NotesView';
+import { GoalsView } from './features/goals/GoalsView';
+import { TimelineView } from './features/timeline/TimelineView';
 
 import { useAppStore } from './store/useAppStore';
 import { useRoutineStore } from './store/useRoutineStore';
@@ -61,6 +68,14 @@ export const App: React.FC = () => {
         return <RoutineView />;
       case 'pomodoro':
         return <PomodoroView />;
+      case 'analytics':
+        return <AnalyticsView />;
+      case 'notes':
+        return <NotesView />;
+      case 'goals':
+        return <GoalsView />;
+      case 'timeline':
+        return <TimelineView />;
       default:
         return (
           <HomeView
@@ -100,6 +115,15 @@ export const App: React.FC = () => {
 
       {/* PIN Lock Screen */}
       <PinLockScreen />
+
+      {/* Global Command Palette (Ctrl+K / Cmd+K) */}
+      <CommandPalette />
+
+      {/* Mini Floating Pomodoro Timer */}
+      <FloatingPomodoroPill />
+
+      {/* Keyboard Shortcuts (?) & Accent Theme Modal */}
+      <KeyboardShortcutsModal />
     </div>
   );
 };

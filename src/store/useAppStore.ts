@@ -5,7 +5,7 @@ import { UserProfile, AppSettings, ThemeMode, NotificationItem, TaskItem } from 
 interface AppState {
   profile: UserProfile;
   settings: AppSettings;
-  activeTab: 'home' | 'tasks' | 'routines' | 'pomodoro';
+  activeTab: 'home' | 'tasks' | 'routines' | 'pomodoro' | 'analytics' | 'notes' | 'goals' | 'timeline';
   isQuickAddOpen: boolean;
   isSettingsOpen: boolean;
   notifications: NotificationItem[];
@@ -13,7 +13,7 @@ interface AppState {
   editingTask: TaskItem | null;
 
   // Actions
-  setActiveTab: (tab: 'home' | 'tasks' | 'routines' | 'pomodoro') => void;
+  setActiveTab: (tab: 'home' | 'tasks' | 'routines' | 'pomodoro' | 'analytics' | 'notes' | 'goals' | 'timeline') => void;
 
   setTheme: (theme: ThemeMode) => void;
   toggleQuickAdd: (open?: boolean) => void;

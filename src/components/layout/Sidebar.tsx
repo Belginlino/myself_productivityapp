@@ -1,15 +1,19 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Home, CheckSquare, Clock, Timer, LogOut, Cloud, Mail, Settings } from 'lucide-react';
+import { Home, CheckSquare, Clock, Timer, BarChart3, StickyNote, Target, CalendarClock, LogOut, Cloud, Mail, Settings } from 'lucide-react';
 import { useAppStore } from '../../store/useAppStore';
 import { logoutFirebase } from '../../firebase/authService';
 import { FirebaseAuthModal } from '../common/FirebaseAuthModal';
 
-export const navItems: { id: 'home' | 'tasks' | 'routines' | 'pomodoro'; label: string; icon: any }[] = [
+export const navItems: { id: 'home' | 'tasks' | 'routines' | 'pomodoro' | 'analytics' | 'notes' | 'goals' | 'timeline'; label: string; icon: any }[] = [
   { id: 'home', label: 'Home', icon: Home },
   { id: 'tasks', label: 'Tasks Timeline', icon: CheckSquare },
+  { id: 'timeline', label: 'Time Blocking', icon: CalendarClock },
   { id: 'routines', label: 'Daily Routine', icon: Clock },
   { id: 'pomodoro', label: 'Pomodoro Focus', icon: Timer },
+  { id: 'goals', label: 'Goals', icon: Target },
+  { id: 'notes', label: 'Brain Dump', icon: StickyNote },
+  { id: 'analytics', label: 'Analytics', icon: BarChart3 },
 ];
 
 

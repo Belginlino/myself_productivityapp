@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { usePomodoroStore } from '../../store/usePomodoroStore';
 import { useTaskStore } from '../../store/useTaskStore';
+import { AmbientSoundBar } from './AmbientSoundBar';
 import { PomodoroMode } from '../../types';
 
 export const PomodoroView: React.FC = () => {
@@ -290,6 +291,9 @@ export const PomodoroView: React.FC = () => {
           </motion.button>
         </div>
       </div>
+
+      {/* Ambient Focus Sounds */}
+      <AmbientSoundBar />
 
       {/* Task Linker Card */}
       <div className="p-5 rounded-3xl bg-[#23324A] border border-white/10 space-y-3">
